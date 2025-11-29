@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme with ActionBar -->
+    <style name="Base.Theme.KabupatenKotaRiauApp"
+        parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Customize colors if needed -->
+    </style>
+
+    <style name="Theme.KabupatenKotaRiauApp"
+        parent="Base.Theme.KabupatenKotaRiauApp" />
+
+</resources>

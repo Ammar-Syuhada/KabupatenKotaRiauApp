@@ -1,0 +1,10 @@
+<resources>
+
+    <style name="Base.Theme.KabupatenKotaRiauApp"
+        parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+    </style>
+
+    <style name="Theme.KabupatenKotaRiauApp"
+        parent="Base.Theme.KabupatenKotaRiauApp" />
+
+</resources>
